@@ -1,0 +1,9 @@
+torch
+torchvision
+datasets
+wandb
+huggingface_hub
+scikit-learn
+matplotlib
+numpy
+tqdm
